@@ -1,0 +1,5 @@
+method,accuracy_pct,ece_pct,nll,brier_score,ood_auroc_pct,eval_time_sec
+Baseline (Standard CE),95.46,1.55,0.1501,0.0715,95.66,8.32
+Temperature Scaling (T=1.25),95.46,0.72,0.1426,0.0704,96.45,8.32
+MC Dropout (T=20),95.4,1.42,0.1491,0.0714,95.69,31.47
+Label Smoothing (eps=0.1),95.65,8.48,0.2156,0.0755,96.45,8.81

@@ -1,0 +1,38 @@
+[
+  {
+    "method": "Baseline (Standard CE)",
+    "accuracy_pct": 95.46,
+    "ece_pct": 1.55,
+    "nll": 0.1501,
+    "brier_score": 0.0715,
+    "ood_auroc_pct": 95.66,
+    "eval_time_sec": 8.32
+  },
+  {
+    "method": "Temperature Scaling (T=1.25)",
+    "accuracy_pct": 95.46,
+    "ece_pct": 0.72,
+    "nll": 0.1426,
+    "brier_score": 0.0704,
+    "ood_auroc_pct": 96.45,
+    "eval_time_sec": 8.32
+  },
+  {
+    "method": "MC Dropout (T=20)",
+    "accuracy_pct": 95.4,
+    "ece_pct": 1.42,
+    "nll": 0.1491,
+    "brier_score": 0.0714,
+    "ood_auroc_pct": 95.69,
+    "eval_time_sec": 31.47
+  },
+  {
+    "method": "Label Smoothing (eps=0.1)",
+    "accuracy_pct": 95.65,
+    "ece_pct": 8.48,
+    "nll": 0.2156,
+    "brier_score": 0.0755,
+    "ood_auroc_pct": 96.45,
+    "eval_time_sec": 8.81
+  }
+]
